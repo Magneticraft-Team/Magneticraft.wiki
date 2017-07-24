@@ -1,7 +1,7 @@
 **Copper Ore**
 
 A common ore that is used in lots of recipes.
-Generates from around Y: to Y:
+Generates from around Y:70 to Y:10
 Default config values: 
 - Max veins per chunk: 11
 - Max blocks per vein: 8
