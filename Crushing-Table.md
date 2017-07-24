@@ -1,6 +1,6 @@
 **Crushing Table** 
 
-The earliest form of ore duplication in Magneticraft; the Crushing Table allows you to crush ores into their corresponding Rocky Chunks.
+The first step in the earliest form of ore duplication in Magneticraft; the Crushing Table allows you to crush ores into their corresponding Rocky Chunks.
 
 Ores placed on the Crushing Table will require a hammer of equal or greater material than the mining level of the ore. Ex. Gold Ore requires an iron level hammer. The level of the hammer also affects the amount of swings you will need to crush the ore, the better the material of the hammer, the faster the ore is crushed. 
 
