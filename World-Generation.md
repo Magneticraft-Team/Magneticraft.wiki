@@ -2,6 +2,11 @@
 
 A common ore that is used in lots of recipes.
 Generates from around Y: to Y:
+Default config values: 
+- Max veins per chunk: 11
+- Max blocks per vein: 8
+- Min Y level: 10
+- Max Y level: 70
 
 **Lead Ore**
 
