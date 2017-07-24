@@ -4,4 +4,4 @@
 
 **Fluids**
 
-* Water|1mb = Steam|10
+* Water|1mb = Steam|10mb
