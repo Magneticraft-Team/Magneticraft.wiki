@@ -3,6 +3,7 @@
 The second step in the ore duplication process. The Wood Sluice allows you to sift Rocky Clumps in to Clumps using water and a bit of time.
 
 Items are placed into the taller barrel of the sluice by right-clicking on it with the item you wish to place in it in your hand. You can place up to 12 items in to the sluice at a time. 
+
 Once the desired number of items have been placed in to the sluice, you then need to right-click on the taller barrel of the sluice with a bucket of water.
 
 The sifted versions of the items you put in will be output in to the world at the lower end of the sluice, where the water runs off.
