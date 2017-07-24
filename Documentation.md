@@ -1,1 +1,0 @@
-Documentation for Magneticraft 2. This documentation will also be used for the in game guide book.
