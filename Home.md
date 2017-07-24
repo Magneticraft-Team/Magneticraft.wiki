@@ -1,7 +1,10 @@
 Welcome to the Magneticraft wiki!
 
+Here will be the documentation for Magneticraft 2! This documentation will also be used for the in game guide book.
+
 # About
-This is a mod that does some stuff, i guess, probably, idk, ask the developers in discord
+Magneticraft is an industrial tech mod that focuses on Multiblocks, and semi-realism. Along with encouraging making of large factories.
+Feel free to join our Discord server.
 [![Support Server Invite](https://img.shields.io/badge/Join-Magneticraft-7289DA.svg?style=flat-square)](https://discord.gg/EhYbA97)
 
 # Contributing
