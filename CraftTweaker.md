@@ -1,5 +1,5 @@
 ### Craft Tweaker Support
-Right now you can edit crusher table recipes and sluice box recipes.
+
 
 ## Crushing table
 ```
@@ -12,14 +12,80 @@ mods.magneticraft.CrushingTable.removeRecipe(<minecraft:iron_ore>);
 # Add a recipe with iron ore as input and 9 iron ingots as output, the las parameter is a oredict flag, if is true, the recipe will use any item with the same oreDict name as iron ore, if it's false it will only accept iron ore
 mods.magneticraft.CrushingTable.addRecipe(<minecraft:iron_ore>, <minecraft:iron_ingot> * 9, true);
 ```
+
 ## SluiceBox
 ```
 # Remove all recipes with sand ore as input
 mods.magneticraft.SluiceBox.removeRecipe(<minecraft:sand>);
 
-# Add a recipe with iron ore as input and 9 thermal expansion iron plates as output, the las parameter is a oredict flag (see crushing table)
-mods.magneticraft.SluiceBox.addRecipe(<minecraft:iron_ore>, <thermalfoundation:material:32> * 9, true);
+# addRecipe: Arguments:
+# 1. input: the recipe input stack
+# 3. output1Probability: The probability to get the ouput1
+# 2. output1: The result of the recipe
+# 4. [optional] Repeat 2 and 3 up to 6 times
+# 5. oredictFlag: If true, it will use the oreDictionary to check if an input stack is equivalent to the recipe input
 
-# The same as the last recipe, but with gold, and this has an extra output, with a probability of 1 (100%) of dropping this extra
-mods.magneticraft.SluiceBox.addRecipe(<minecraft:gold_ore>, <thermalfoundation:material:33> * 9, 1, <minecraft:iron_ore>, true);
+# Add a recipe with gold ore as input and 9 gold nuggets as output
+mods.magneticraft.SluiceBox.addRecipe(<minecraft:gold_ore>, 1.0, <minecraft:gold_nugget> * 9, true);
+
+# Add a recipe with gravel as input where 50% of the time returns a flint piece and 15% of the time retuns a gold nugget
+mods.magneticraft.SluiceBox.addRecipe(<minecraft:gravel>, 0.15, <minecraft:gold_nugget>, 0.5, <minecraft:flint>, true);
+
+# Add a recipe with sand as input where 5% of the time returns a gold nugget, 0.1% of the time retuns a flint pieze and 10% of the time returns a quarts pieze
+mods.magneticraft.SluiceBox.addRecipe(<minecraft:sand>, 0.05, <minecraft:gold_nugget>, 0.001, <minecraft:flint>, 0.1, <minecraft:quartz>, true);
 ```
+
+# Grinder
+```
+# Remove all recipes with iron ore as input
+mods.magneticraft.Grinder.removeRecipe(<minecraft:iron_ore>);
+
+# addRecipe: Arguments:
+# 1. input: the recipe input stack
+# 2. primaryOutput: The result of the recipe, there is a 100% chance to get it
+# 3. extraOutput: Extra result that you get sometimes
+# 4. probability: the probability to get an extra output, for example 0.5 is 50% of the time and 0.0 is never
+# 5. ticks: amount of game ticks need to complete the recipe
+# 6. oredictFlag: If true, it will use the oreDictionary to check if an input stack is equivalent to the recipe input
+
+# Add a recipe with iron ore as input, iron ingot as output and with a 0.5 (50%) extra chance to get a gold ingot as extra output
+mods.magneticraft.Grinder.addRecipe(<minecraft:iron_ore>, <minecraft:iron_ingot>, <minecraft:gold_ingot>, 0.5, 80, true);
+
+# Adds a recipe with only one output, basically anything with 0 chance is ignored
+mods.magneticraft.Grinder.addRecipe(<minecraft:gold_ore>, <minecraft:gold_ingot>, <minecraft:stone>, 0.0, 50, true);
+```
+
+# Sieve
+```
+# Remove all recipes with iron rocky chunk as input
+mods.magneticraft.Sieve.removeRecipe(<magneticraft:rocky_chunks>);
+
+# addRecipe: Arguments:
+# 1. input: the recipe input stack
+# 2. output1: The primary result of the recipe
+# 2. output1Probability: The probability to get the output1
+# 3. output2: The secondary result of the recipe
+# 4. output2Probability: The probability to get the output2
+# 5. output3: The tertiary result of the recipe
+# 6. output3Probability: The probability to get the output3
+# 7. ticks: amount of game ticks need to complete the recipe
+# 8. oredictFlag: If true, it will use the oreDictionary to check if an input stack is equivalent to the recipe input
+
+# Add a recipe with iron ore as input,
+mods.magneticraft.Sieve.addRecipe(<minecraft:iron_ore>, <minecraft:iron_ingot>, 1.0, <minecraft:gold_ingot>, 0.25, <minecraft:gravel>, 0.15, 40, true);
+
+# Adds a recipe with only one output, basically anything with 0 chance is ignored
+mods.magneticraft.Sieve.addRecipe(<minecraft:iron_ore>, <minecraft:iron_ingot>, 1.0, <minecraft:stone>, 0.0, <minecraft:stone>, 0.0, 100, true);
+```
+
+# Thermopile
+```
+# Remove a block from the list of heat source, this includes hot blocks and cold blocks (Note: must be a block)
+mods.magneticraft.Thermopile.removeRecipe(<minecraft:ice>);
+
+# Add a block to the list of heat source, the first argument is the block (must be a block) and the second argument is the "heat",
+# basicaly a simbolic value of the heat of the block, if it's positive, the block is a heat source, if it's negative, the block is a cold source, 0 is not allowed
+mods.magneticraft.Thermopile.addRecipe(<minecraft:ice>, -200);
+```
+
+
