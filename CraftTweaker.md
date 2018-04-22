@@ -11,6 +11,15 @@ mods.magneticraft.CrushingTable.removeRecipe(<minecraft:iron_ore>);
 
 # Add a recipe with iron ore as input and 9 iron ingots as output, the las parameter is a oredict flag, if is true, the recipe will use any item with the same oreDict name as iron ore, if it's false it will only accept iron ore
 mods.magneticraft.CrushingTable.addRecipe(<minecraft:iron_ore>, <minecraft:iron_ingot> * 9, true);
+
+# This lines add the vanilla pickaxes as equivalent hammers
+# The args are: mining level, speed and durability spend per item processed
+mods.magneticraft.CrushingTable.addHammer(<minecraft:stone_pickaxe>, 1, 8, 1);
+mods.magneticraft.CrushingTable.addHammer(<minecraft:iron_pickaxe>, 2, 10, 1);
+mods.magneticraft.CrushingTable.addHammer(<minecraft:diamond_pickaxe>, 4, 15, 1);
+
+# Remove the stone_hammer so it can't be used in the crushing table
+mods.magneticraft.CrushingTable.removeHammer(<magneticraft:stone_hammer>);
 ```
 
 ## SluiceBox
