@@ -1,5 +1,5 @@
-### Craft Tweaker Support
-
+### CraftTweaker Support
+*Note*: To use the CraftTweaker you need to include the lib [mtlib](https://minecraft.curseforge.com/projects/mtlib) otherwise the mod will crash when trying to use the Api. Usually mtlib is already included because is needed for ModTweaker.
 
 ## Crushing table
 ```
