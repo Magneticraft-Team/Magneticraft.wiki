@@ -72,13 +72,13 @@ mods.magneticraft.Sieve.removeRecipe(<magneticraft:rocky_chunks>);
 # addRecipe: Arguments:
 # 1. input: the recipe input stack
 # 2. output1: The primary result of the recipe
-# 2. output1Probability: The probability to get the output1
-# 3. output2: The secondary result of the recipe
-# 4. output2Probability: The probability to get the output2
-# 5. output3: The tertiary result of the recipe
-# 6. output3Probability: The probability to get the output3
-# 7. ticks: amount of game ticks need to complete the recipe
-# 8. oredictFlag: If true, it will use the oreDictionary to check if an input stack is equivalent to the recipe input
+# 3. output1Probability: The probability to get the output1
+# 4. output2: The secondary result of the recipe
+# 5. output2Probability: The probability to get the output2
+# 6. output3: The tertiary result of the recipe
+# 7. output3Probability: The probability to get the output3
+# 8. ticks: amount of game ticks need to complete the recipe
+# 9. oredictFlag: If true, it will use the oreDictionary to check if an input stack is equivalent to the recipe input
 
 # Add a recipe with iron ore as input,
 mods.magneticraft.Sieve.addRecipe(<minecraft:iron_ore>, <minecraft:iron_ingot>, 1.0, <minecraft:gold_ingot>, 0.25, <minecraft:gravel>, 0.15, 40, true);
@@ -97,4 +97,49 @@ mods.magneticraft.Thermopile.removeRecipe(<minecraft:ice>);
 mods.magneticraft.Thermopile.addRecipe(<minecraft:ice>, -200);
 ```
 
+# Hydraulic Press
+```
+# Remove the recipe with iron ingot as input min the mode 0.
+mods.magneticraft.HydraulicPress.removeRecipe(<minecraft:iron_ingot>, 0);
 
+# addRecipe: Arguments:
+# 1. input: the recipe input stack
+# 2. output: The primary result of the recipe
+# 3. duration: amount of game ticks need to complete the recipe
+# 4. mode: 0 -> Plates, 1 -> Light plates, 2 -> Heavy plates
+# 5. useOreDict:  If true, it will use the oreDictionary to check if an input stack is equivalent to the recipe input
+
+# Add a new Hydraulic Press recipe to convert snow blocks into snow balls.
+mods.magneticraft.HydraulicPress.addRecipe(<minecraft:snow>, <minecraft:snowball> * 4, 10, 0, true);
+```
+
+# Oil Heater
+```
+# Remove the recipe with water as input
+mods.magneticraft.OilHeater.removeRecipe(<liquid:water>);
+
+# addRecipe: Arguments:
+# 1. input: the recipe input stack
+# 2. output: The result of the recipe
+# 3. duration: amount of game ticks need to complete the recipe
+# 4. minTemprature: temperature in kelvin needed to start to the processing
+
+# Add a recipe to convert lava into steam, every 10 ticks, with the temperature of 2550K
+mods.magneticraft.OilHeater.addRecipe(<liquid:lava> * 10, <liquid:steam> * 100, 10, 2500);
+```
+
+# Refinery
+```
+# Remove the recipe with hot crude as input
+mods.magneticraft.Refinery.removeRecipe(<liquid:hot_crude>);
+
+# addRecipe: Arguments:
+# 1. input: the recipe input stack
+# 2. output1: The result of the recipe in the level 1
+# 3. output2: The result of the recipe in the level 2
+# 4. output3: The result of the recipe in the level 3
+# 5. duration: amount of game ticks need to complete the recipe
+
+# Add a recipe to convert steam into water every 10 ticks
+mods.magneticraft.Refinery.addRecipe(<liquid:lava> * 10, <liquid:water>, null, null, 10);
+```
