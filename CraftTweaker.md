@@ -106,7 +106,7 @@ mods.magneticraft.HydraulicPress.removeRecipe(<minecraft:iron_ingot>, 0);
 # 1. input: the recipe input stack
 # 2. output: The primary result of the recipe
 # 3. duration: amount of game ticks need to complete the recipe
-# 4. mode: 0 -> Plates, 1 -> Light plates, 2 -> Heavy plates
+# 4. mode: 0 -> Plates from other mods, 1 -> Double plates, 2 -> Heavy plates
 # 5. useOreDict:  If true, it will use the oreDictionary to check if an input stack is equivalent to the recipe input
 
 # Add a new Hydraulic Press recipe to convert snow blocks into snow balls.
